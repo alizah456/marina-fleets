@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fishing - Marina Fleet</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome CDN for icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  
+  <style>
+  /* Navbar Customization */
+  .navbar {
+    height: 4.5rem; /* Increased height of navbar */
+  }
+  
+  .navbar-brand {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo-img {
+    height: 40px; /* Set the height of your logo */
+    margin-right: 10px;
+  }
+  
+  .logo-text {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  /* Change the navbar background color to a navy blue */
+  .bg-navy {
+    background-color: #003366 !important; /* Navy blue color */
+  }
+  
+  .navbar-dark .navbar-nav .nav-link {
+    color: #ffffff !important; /* White color for links */
+  }
+  
+  /* Active link styling */
+  .navbar-nav .nav-link.active {
+    color: #ffd700 !important; /* Gold color when active */
+    background-color: #004080 !important; /* Darker blue background */
+    border-radius: 5px;
+    font-weight: bold;  /* Makes the active link bold */
+  }
+  
+  /* Dropdown Menu Styling */
+  .dropdown-menu {
+    background-color: #003366 !important; /* Navy background for dropdown */
+  }
+  
+  .dropdown-item {
+    color: white !important;
+  }
+  
+  .dropdown-item:hover {
+    background-color: #004080 !important; /* Darker blue on hover */
+  }
+  
+  /* Content Styling */
+  #content {
+    padding: 20px;
+    font-size: 20px;
+  }
+  .centered-button {
+    padding: 40px 30px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+  }
+  
+  .card{
+    margin-bottom: 50px;
+  }
+  h1{text-align: center;}
+  .container1{
+    background-color: aquamarine;
+    width:100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  /* Image hover effect */
+  .card-img-top {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card-img-top:hover {
+    transform: scale(1.05); /* Slightly enlarge the image */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Add a subtle shadow */
+  }
+  </style>
+
+    <!-- Navbar with Logo and Dropdown -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-navy fixed-top">
+        <div class="container-fluid">
+            <!-- Logo Section -->
+            <a class="navbar-brand" href="#">
+                <img src="images/logo1-removebg-preview.png" alt="Logo" class="logo-img"  height="100px" width="100px">
+                <span class="logo-text">Marina Fleet</span>
+            </a>
+            
+            <!-- Navbar Links -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" onclick="highlightActiveLink(event)">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html" onclick="highlightActiveLink(event)">Gallery</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Fleets
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="luxury.html" onclick="highlightActiveLink(event)">Luxury Ships</a></li>
+                            <li><a class="dropdown-item" href="saling.html" onclick="highlightActiveLink(event)">Sailing Ships</a></li>
+                            <li><a class="dropdown-item" href="fishing.html" onclick="highlightActiveLink(event)">Fishing Ships</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" onclick="highlightActiveLink(event)">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="contact.html" onclick="highlightActiveLink(event)">Contact Us</a>
+                  </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<div>
+  <img src="images folder/fishing banner.png" class="img-fluid" alt="Fishing Banner" height="500px">
+</div>
+
+    <div class="container1">
+        A "fishing ship," also called a "fishing vessel," is a maritime vessel specifically designed and equipped to catch fish and other aquatic life, typically utilizing various fishing gear like nets, lines, and traps, often incorporating advanced technology like sonar and satellite navigation to locate fish effectively; the most common type of fishing vessel is a "trawler," which uses trawl nets to catch large quantities of fish by dragging them along the seabed or midwater depending on the desired catch. 
+    </div>
+
+    <h1>Our Fishing Fleet</h1>
+
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <img src= "images folder/fishing8.jpg" class="card-img-top" alt="Fishing Ship 1" height="400px" width="400px">
+                <div class="card-body">
+                    <h5 class="card-title">5000 PKR</h5>
+                    <a href="fishingdetail.html" class="btn btn-primary">Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <img src="images folder/fishing2.jpg" class="card-img-top" alt="Fishing Ship 2" height="400px" width="400px">
+                <div class="card-body">
+                    <h5 class="card-title">18000 PKR</h5>
+                    <a href="fishing2.html" class="btn btn-primary">Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <img src="images folder/fishing3.jpg" class="card-img-top" alt="Fishing Ship 3" height="400px" width="400px">
+                <div class="card-body">
+                    <h5 class="card-title">12000 PKR</h5>
+                    <a href="fishing3.html" class="btn btn-primary">Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <img src="images folder/fishing4.jpg" class="card-img-top" alt="Fishing Ship 4" height="400px" width="400px">
+                <div class="card-body">
+                    <h5 class="card-title">10000 PKR</h5>
+                    <a href="fishing4.html" class="btn btn-primary">Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <img src="images folder/fishing6.jpg" class="card-img-top" alt="Fishing Ship 5" height="400px" width="400px">
+                <div class="card-body">
+                    <h5 class="card-title">16000 PKR</h5>
+                    <a href="fishing5.html" class="btn btn-primary">Details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem;">
+                <img src="images folder/fishing7.jpg" class="card-img-top" alt="Fishing Ship 6" height="400px" width="400px">
+                <div class="card-body">
+                    <h5 class="card-title">15000 PKR</h5>
+                    <a href="fishing6.html" class="btn btn-primary">Details</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="bg-dark text-light py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Footer Navigation Links -->
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light">Home</a></li>
+                        <li><a href="about.html" class="text-light">About Us</a></li>
+                        <li><a href="gallery.html" class="text-light">Gallery</a></li>
+                        <li><a href="contact.html" class="text-light">Contact info</a></li>
+                        <li><a href="contact.html" class="text-light">site map</a></li>
+                        <li><a href="contact.html" class="text-light">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Follow Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://www.facebook.com/login.php/" class="text-light"><i class="fab fa-facebook"></i> Facebook</a></li>
+                        <li><a href="https://www.instagram.com/#" class="text-light"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="https://www.linkedin.com/login" class="text-light"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="col-md-3">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-phone-alt"></i> +92 234 567 890</li>
+                        <li><i class="fas fa-envelope"></i> @marinafleet.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Marina Drive, Coastal City</li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Subscription -->
+                <div class="col-md-3">
+                    <h5>Newsletter</h5>
+                    <p>Sign up for updates and exclusive offers.</p>
+                    <form id="newsletterForm">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                            <button class="btn btn-primary" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="row mt-4">
+                <div class="col text-center">
+                    <p>&copy; 2025 Marina Fleet. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<!-- Bootstrap JS (with Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+<!-- Your Custom JavaScript -->
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        // Function to highlight the active link in the navbar
+        function highlightActiveLink(event) {
+            // Get all the links in the navbar
+            const links = document.querySelectorAll('.navbar-nav .nav-link');
+            
+            // Remove active class from all links
+            links.forEach(link => link.classList.remove('active'));
+
+            // Add active class to the clicked link
+            event.target.classList.add('active');
+        }
+
+        // Attach the function to all links in the navbar
+        const navbarLinks = document.querySelectorAll('.navbar-nav .nav-link');
+        navbarLinks.forEach(link => {
+            link.addEventListener('click', highlightActiveLink);
+        });
+    });
+</script>
+</body>
+</html>

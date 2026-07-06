@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Marina Fleet</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome CDN for icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar with Logo and Dropdown -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-navy fixed-top">
+        <div class="container-fluid">
+            <!-- Logo Section -->
+            <a class="navbar-brand" href="#">
+                <img src="images folder/logo1-removebg-preview.png" alt="Logo" class="logo-img"  height="100px" width="100px">
+                <span class="logo-text">Marina Fleet</span>
+            </a>
+            
+            <!-- Navbar Links -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" onclick="highlightActiveLink(event)">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html" onclick="highlightActiveLink(event)">Gallery</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Fleets
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="luxury.html" onclick="highlightActiveLink(event)">Luxury Ships</a></li>
+                            <li><a class="dropdown-item" href="saling.html" onclick="highlightActiveLink(event)">Sailing Ships</a></li>
+                            <li><a class="dropdown-item" href="fishing.html" onclick="highlightActiveLink(event)">Fishing Ships</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" onclick="highlightActiveLink(event)">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="contact.html" onclick="highlightActiveLink(event)">Contact Us</a>
+                  </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<!-- Main Content -->
+<div class="image-container">
+    <p class="fade-in-text" id="text1">SEE WHAT SEA LOVERS ARE SAYING</p>
+
+    <!-- Button positioned below the text -->
+     <a href="luxury.html">
+    <button class="below-text-button" id="btn2">view more  <button></a>
+</div>
+
+
+
+
+    <h3>DETAIL INFORMATION</h3>
+    <p>A cruise is an extraordinary way to explore the world’s most scenic destinations, offering an unforgettable vacation experience. Ships equipped with modern amenities, top-tier service, and exciting onboard activities make cruising one of the most popular travel choices. From relaxing sea voyages to luxurious multi-destination trips, there is a cruise experience for everyone.</p>
+
+    <div>
+        <h2>INFORMATION</h2>
+        <div class="row">
+            <div class="col-4">
+                <img src="images%20folder/img5.jpeg" class="card-img-top" alt="...">
+            </div>
+            <div class="col-4">
+                <img src="images%20folder/img6.webp" class="card-img-top" alt="...">
+            </div>
+            <div class="col-4">
+                <img src="images%20folder/img7.webp" class="card-img-top" alt="...">
+            </div>
+        </div>
+    </div>
+
+    <div class="container3">
+        <h2>OUR BIGGEST AWARDS AND WINNERS</h2>
+        <div class="row">
+            <div class="col-4">
+                <img src="images%20folder/img8.jpeg" class="card-img-top" alt="...">
+            </div>
+            <div class="col-4">
+                <img src="images%20folder/img9.jpeg" class="card-img-top" alt="...">
+            </div>
+            <div class="col-4">
+                <img src="images%20folder/img10.jpeg" class="card-img-top" alt="..." height="320px" width="350px">
+            </div>
+        </div> 
+    </div>
+
+    <p id="textstyle">Mini Gallery</p>
+    <p class="text">(our exclusive gallery)</p>
+    <!-- Gallery Section -->
+    <div class="container py-4">
+        <div class="row g-3">
+            <!-- 1st row of images -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img11.jpg" alt="Image 1" class="card-img-top" height="320px" width="350px">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img12.jpg" alt="Image 2" class="card-img-top"height="320px" width="350px" >
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img13.jpg" alt="Image 3" class="card-img-top"height="320px" width="350px" >
+                </div>
+            </div>
+
+            <!-- 2nd row of images -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/1mg14.jpg" alt="Image 4" class="card-img-top"height="320px" width="350px" >
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img15.jpg" alt="Image 5" class="card-img-top"height="320px" width="350px" >
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img16.jpg" alt="Image 6" class="card-img-top"height="320px" width="350px"  >
+                </div>
+            </div>
+
+            <!-- 3rd row of images -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img17.jpg" alt="Image 7" class="card-img-top"height="320px" width="350px" >
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img18.jpg" alt="Image 8" class="card-img-top"height="320px" width="350px" >
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img20.jpg" alt="Image 9" class="card-img-top"height="320px" width="350px" >
+                </div>
+            </div>
+
+            <!-- 4th row of images -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img22.jpg" alt="Image 10" class="card-img-top"height="320px" width="350px" >
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img23.jpg" alt="Image 11" class="card-img-top"height="320px" width="350px" >
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="images%20folder/img19.jpg" alt="Image 12" class="card-img-top"height="320px" width="350px" >
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Centered Button -->
+    <div class="text-center mt-4">
+        <a href="gallery.html">
+        <button class="btn btn-primary">View more
+        
+        </button>
+        </a>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="bg-dark text-light py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Footer Navigation Links -->
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light">Home</a></li>
+                        <li><a href="about.html" class="text-light">About Us</a></li>
+                        <li><a href="gallery.html" class="text-light">Gallery</a></li>
+                        <li><a href="contact.html" class="text-light">Contact info</a></li>
+                        <li><a href="contact.html" class="text-light">site map</a></li>
+                        <li><a href="contact.html" class="text-light">Feedback</a></li>
+                    </ul>
+                </div>
+                <!-- Social Media Links -->
+                <div class="col-md-3">
+                    <h5>Follow Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://www.facebook.com/login.php/" class="text-light"><i class="fab fa-facebook"></i> Facebook</a></li>
+                        <li><a href="https://www.instagram.com/#" class="text-light"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="https://www.linkedin.com/login" class="text-light"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="col-md-3">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-phone-alt"></i> +92 234 567 890</li>
+                        <li><i class="fas fa-envelope"></i> @marinafleet.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Marina Drive, Coastal City</li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Subscription -->
+                <div class="col-md-3">
+                    <h5>Newsletter</h5>
+                    <p>Sign up for updates and exclusive offers.</p>
+                    <form id="newsletterForm">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                            <button class="btn btn-primary" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="row mt-4">
+                <div class="col text-center">
+                    <p>&copy; 2025 Marina Fleet. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <!-- Bootstrap JS (with Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

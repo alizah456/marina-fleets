@@ -1,0 +1,288 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marina-Fleet</title>
+
+    <!-- jQuery and Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.0/jquery.min.js" integrity="sha512-3gJwYpMe3QewGELv8k/BX9vcqhryRdzRMxVfq6ngyWXwo03GFEzjsUm8Q7RZcHPHksttq7/GFoxjCVUjkjvPdw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule="" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<style>
+    .modal-body form {
+    background-color: #57cddf; /* Black background */
+    color: #fff; /* White text for readability */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+</style>
+    <style>
+        /* Navbar Customization */
+        .navbar {
+            height: 4.5rem; /* Increased height of navbar */
+        }
+        
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-img {
+            height: 40px; /* Set the height of your logo */
+            margin-right: 10px;
+        }
+        
+        .logo-text {
+            color: #ffffff;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        /* Change the navbar background color to a navy blue */
+        .bg-navy {
+            background-color: #003366 !important; /* Navy blue color */
+        }
+        
+        .navbar-dark .navbar-nav .nav-link {
+            color: #ffffff !important; /* White color for links */
+        }
+        
+        /* Active link styling */
+        .navbar-nav .nav-link.active {
+            color: #ffd700 !important; /* Gold color when active */
+            background-color: #004080 !important; /* Darker blue background */
+            border-radius: 5px;
+        }
+        
+        /* Dropdown Menu Styling */
+        .dropdown-menu {
+            background-color: #003366 !important; /* Navy background for dropdown */
+        }
+        
+        .dropdown-item {
+            color: white !important;
+        }
+        
+        .dropdown-item:hover {
+            background-color: #004080 !important; /* Darker blue on hover */
+        }
+        
+        body {
+            margin-top: 4.5rem; /* Adjust this based on your navbar's height */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar with Logo and Dropdown -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-navy fixed-top">
+        <div class="container-fluid">
+            <!-- Logo Section -->
+            <a class="navbar-brand" href="#">
+                <img src="images folder/logo1-removebg-preview.png" alt="Logo" class="logo-img" height="100px" width="100px">
+                <span class="logo-text">Marina Fleet</span>
+            </a>
+            
+            <!-- Navbar Links -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html" onclick="highlightActiveLink(event)">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html" onclick="highlightActiveLink(event)">Gallery</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Fleets
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="luxury.html" onclick="highlightActiveLink(event)">Luxury Ships</a></li>
+                            <li><a class="dropdown-item" href="saling.html" onclick="highlightActiveLink(event)">Sailing Ships</a></li>
+                            
+                            <li><a class="dropdown-item" href="fishing.html" onclick="highlightActiveLink(event)">Fishing Ships</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" onclick="highlightActiveLink(event)">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html" onclick="highlightActiveLink(event)">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <br>
+    <div class="container">
+        <div class="row">
+            <div class="pic col-md-6">
+        <img id="image" src="images folder/IMG-20250127-WA0037.jpg" alt="error" style="height: 800px;width: 100%;box-shadow: 2px 2px 15px black;">
+        <a href="Crystal Serenity.pdf" download style="color: #032324; font-size: 25px; margin-left: 200px;text-transform: capitalize">Download file</a></div>
+    <div class="col-md-6">
+        <h1 id="name" style="font-size:58px;margin-top: 18px;display: flex;align-items: center;justify-content: center;margin-left: 20px;">Oceania Marina
+        </h1><hr class="w-50  mx-auto">
+       <h3 style="font-size:22px;text-transform: uppercase;margin-top: 30px;display: flex;align-items: center;justify-content: center;margin-left: 20px;">detail:</h3><hr class="w-25  mx-auto" style="color: #207685;">
+       <p id="details" style="font-size:18px;margin-left: 24px;align-items: center;display: flex;align-items: center;justify-content: center;margin-left: 50px;"> Oceania Marina is a luxury cruise ship that offers spacious suites, fine dining, and exceptional service</p>
+       <h3 style="font-size:22px;text-transform: uppercase;display: flex;align-items: center;justify-content: center;">cost:</h3>
+       <p id="price" style="font-size: larger;display: flex;align-items: center;justify-content: center;">PKR 68,000,000,000
+    </p>
+      <!--buy Button trigger modal -->
+<button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal" style="width: 50%;background-color: rgb(103, 161, 158);margin-left: 143px; text-transform: uppercase;font-size: 15px;">
+ <b>Buy Now</b>
+</button>
+
+<!--buy Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Hi Customer!</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+       <b style="margin-left: 140px;font-size: 20px;">Kindly Fill the form!<br>
+       <div class="container checkout">
+        <form action="" class="mt-2 mx-auto"><br>
+           <img src="images folder/logo1-removebg-preview.png" style="width: 60%; height: 140px;margin-left: 75px;"> <h1><b></b></h1><br>
+          <input type="text" style="background-color: #a9cec4ad; color: rgb(0, 0, 0);" name="username" id="username" class="inputt add form-control mt-2" placeholder="Enter Your First Name" required="">
+          <input type="email" style="background-color: #a9cec4ad; color: rgb(0, 0, 0);" name="email" id="email" class="inputt add form-control mt-2" placeholder="Enter Email" required="">
+          <input type="number" style="background-color: #a9cec4ad; color: rgb(0, 0, 0);" pattern="/d+" name="phone" id="phone" class="inputt add form-control mt-2" placeholder="Enter The Phone Number" required="">
+          <br>
+          <a class="btn" style="margin-left: 150px;font-size: 20px;padding:1px 20px;background-color: #296570;color: rgb(214, 220, 224);" href="thankyou.html">Submit</a>
+          
+          
+          </form>
+      </div></b> 
+      </div>
+      <div class="modal-footer">
+  
+      
+      
+      
+      </div>
+    </div>
+  </div>
+</div>
+<!-- rent -->
+        <h2 style="font-size:33px;text-transform: uppercase;margin-top: 30px;display: flex;align-items: center;justify-content: center;">available for rent</h2><hr class="w-25  mx-auto" style="color: #207685;">
+        <h3 style="font-size:22px;text-transform: uppercase;margin-top: 30px;display: flex;align-items: center;justify-content: center;">Facilities:</h3><hr class="w-25  mx-auto " style="color: #207685;">
+      <p style="font-size:16px;display: flex;align-items:center ;justify-content: center;margin-left: 30px;">Modern Design, Floor-to-Ceiling Sliding Glass Doors
+        Largest Staterooms in the Industry
+        Private Balconies
+        Multiple Lounges with Panoramic Views
+        Spacious Sun Decks
+        Single Seating Dining Room
+        Breakfast Room Service
+        Contemporary Styling Throughout
+        Elevator Service to All Decks</p>
+        <h3 style="font-size:22px;text-transform: uppercase;display: flex;align-items: center;justify-content: center;">rent for one week:</h3>
+        <p id="rent" style="font-size: larger;display: flex;align-items: center;justify-content: center;"></p>
+       <!--rent Button trigger modal -->
+<button type="button " class="btn btn-classic" style="width: 50%;background-color: rgb(103, 161, 158);margin-left: 143px; text-transform: uppercase;font-size: 15px;" data-bs-toggle="modal" data-bs-target="#exampleModal">
+ <b> Rent Now</b>
+</button>
+
+ </div>
+</div>
+      </div>
+      <!-- related  -->
+      <br><br>
+      <h1 class="related " style="margin-left: 485px;margin-top: 30px;text-transform: capitalize;">our best Luxury ships</h1><hr class="w-50  mx-auto "><br>
+<div class="container related">
+  <div class="row" style="margin-left: 30px;">
+    <div class="col-lg-3">
+      <img src="images folder/luxury2.jpeg" alt="" style="height: 239px; width: 210px;">
+    </div>
+    <div class="col-lg-3">
+      <img src="images folder/luxury3.jpeg" alt="" style="height: 239px; width: 210px;">
+    </div>
+    <div class="col-lg-3">
+      <img src="images folder/luxury4.jpeg" alt="" style="height: 239px; width: 210px;">
+    </div>
+    <div class="col-lg-3">
+      <img src="images folder/luxury5.jpeg" alt="" style="height: 239px; width: 210px;">
+    </div>
+  </div>
+</div>
+
+    
+
+    <footer class="bg-dark text-light py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light">Home</a></li>
+                        <li><a href="about.html" class="text-light">About Us</a></li>
+                        <li><a href="gallery.html" class="text-light">Gallery</a></li>
+                        <li><a href="contact.html" class="text-light">Contact info</a></li>
+                        <li><a href="contact.html" class="text-light">site map</a></li>
+                        <li><a href="contact.html" class="text-light">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Follow Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://www.facebook.com/login.php/" class="text-light"><i class="fab fa-facebook"></i> Facebook</a></li>
+                        <li><a href="https://www.instagram.com/#" class="text-light"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="https://www.linkedin.com/login" class="text-light"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-phone-alt"></i> +92 234 567 890</li>
+                        <li><i class="fas fa-envelope"></i> @marinafleet.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Marina Drive, Coastal City</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Newsletter</h5>
+                    <p>Sign up for updates and exclusive offers.</p>
+                    <form id="newsletterForm">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                            <button class="btn btn-primary" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="row mt-4">
+                <div class="col text-center">
+                    <p>&copy; 2025 Marina Fleet. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Function to highlight the active link in the navbar
+            function highlightActiveLink(event) {
+                const links = document.querySelectorAll('.navbar-nav .nav-link');
+                links.forEach(link => link.classList.remove('active'));
+                event.target.classList.add('active');
+            }
+
+            // Add event listeners for all navbar links
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            navLinks.forEach(link => {
+                link.addEventListener('click', highlightActiveLink);
+            });
+        });
+    </script>
+</body>
